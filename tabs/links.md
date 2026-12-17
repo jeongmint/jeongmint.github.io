@@ -60,5 +60,9 @@ page_data:
       title: "🧊 oky-generator"
       url: "https://github.com/jeongmint/oky-generator"
       info: "그림 한 장을 3D 메시로. 블렌더 애드온 + 로컬 TripoSR 백엔드"
+    - type: id_tool
+      title: "🧵 한땀"
+      url: "https://github.com/jeongmint/hanttam"
+      info: "한글 글자, 그림, 손그림을 자수기 PES 파일로. 브라우저 자수 편집기"
 
 ---
